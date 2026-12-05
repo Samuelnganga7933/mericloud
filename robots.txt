@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mericloud.tech/sitemap.xml
+Sitemap: https://studio.mericloud.tech/sitemap.xml

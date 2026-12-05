@@ -1,21 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://mericloud.tech/</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://studio.mericloud.tech/</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://mericloud.tech/privacy.html</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://studio.mericloud.tech/privacy.html</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
-    <loc>https://mericloud.tech/terms.html</loc>
-    <lastmod>2026-11-14</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://studio.mericloud.tech/terms.html</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>
