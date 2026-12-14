@@ -1,23 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://studio.mericloud.tech/</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://studio.mericloud.tech/privacy.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://studio.mericloud.tech/terms.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://studio.mericloud.tech/services/custom-software-development.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
-  <url>
-    <loc>https://studio.mericloud.tech/services/api-development-integration.html</loc>
-    <lastmod>2026-12-05</lastmod>
-  </url>
+  <url><loc>https://studio.mericloud.tech/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/privacy.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/terms.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/services/custom-software-development.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/services/ecommerce-business-systems.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/services/ai-engineering.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/services/business-process-automation.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/services/cloud-network-engineering.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/services/cybersecurity-resilience.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/services/software-maintenance-recovery.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/services/technical-consultancy.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/services/legal-technology.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://studio.mericloud.tech/services/api-development-integration.html</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>
